@@ -2,22 +2,21 @@
 
 Catálogo automático de downloads, somente leitura, com busca e cópia de URLs. PHP, HTML/CSS e JavaScript nativo; sem login, banco ou cadastro de arquivos.
 
-_Atualizado em 27/11/2026 · Adequação documental HUB-EVO-001/08 em revisão._
+_Atualizado em 27/11/2026 · Adequação documental HUB-EVO-001/08 homologada e integrada (#5)._
 
 ## Situação atual
 
 | Indicador | Situação |
 | --- | --- |
 | **Primeira versão** | MVP e DEP-001 homologados em 09/10/2026; operação de listagem, cópia e download confirmada pelo responsável |
-| **Agora** | Governança e painel Modelo B preparados; aplicação e implantação existentes preservadas |
-| **Quanto falta** | Nenhuma pendência do MVP registrada. Adequação documental aguarda aceite; evolução visual futura por gate próprio |
-| **Próximo passo** | Homologar esta adequação; manter operação e tratar somente demanda autorizada |
+| **Agora** | Governança e painel Modelo B integrados; aplicação e implantação existentes preservadas |
+| **Quanto falta** | Nenhuma pendência do MVP registrada. Evolução visual futura por gate próprio |
+| **Próximo passo** | Manter operação e tratar somente demanda autorizada |
 
 ## Pendências
 
 | Prioridade | O que falta | Próxima ação |
 | --- | --- | --- |
-| Documental | Aceite/integração da governança | Revisar esta PR e [AGENTS](AGENTS.md) |
 | Futura | Avaliar SIS-EVO-001 quando referência homologada | Não impor login, sidebar, banco ou refatoração |
 | Operacional | Exposição pública de novos arquivos | Confirmar autorização de divulgação; não tratar URL obscura como controle de acesso |
 

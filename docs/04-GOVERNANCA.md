@@ -1,6 +1,6 @@
 # 04 — Regras locais de desenvolvimento e homologação
 
-A [entrada AGENTS](../AGENTS.md) define composição e revisões propostas nesta adequação. Este documento mantém regras locais.
+A [entrada AGENTS](../AGENTS.md) define composição e revisões homologadas na adequação HUB-EVO-001/08 (#5). Este documento mantém regras locais.
 
 ## Identidade
 

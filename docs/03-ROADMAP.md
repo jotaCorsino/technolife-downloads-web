@@ -52,4 +52,4 @@ Qualquer mudança posterior de escopo deve ser registrada antes de implementada.
 
 ## Adequação HUB-EVO-001/08 — 27/11/2026
 
-MVP e DEP-001 preservados, sem reiniciar gates. Proposta de AGENTS e Modelo B, sem alteração de aplicação. SIS-EVO-001 futura e condicionada; catálogo público read-only permanece. Gate documental desta PR; nenhum teste ou deploy novo.
+MVP e DEP-001 preservados, sem reiniciar gates. AGENTS e Modelo B homologados e integrados (#5), sem alteração de aplicação. SIS-EVO-001 futura e condicionada; catálogo público read-only permanece. Gate documental encerrado; nenhum teste ou deploy novo.
