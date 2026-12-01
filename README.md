@@ -1,5 +1,7 @@
 # Technolife — Central de Links
 
+**Composição interna — implementação do fornecedor (01/12/2026):** `renderLinksCatalog()` centraliza a seção original, chamada tanto pela página pública quanto pelo modo de inclusão PHP selecionado exclusivamente por constante do chamador (`TECHNOLIFE_LINKS_CATALOG_REQUEST`). Nenhuma rota interna pública nova, nenhuma seleção por query/header/cookie. Chamador operacional deve validar identidade/origem; laboratório isolado pelo Portal. Scanner, métrica, app.js, estilos públicos, kit C2 e configuração preservados. Delta requer regressão da página PHP, paridade HTML do catálogo interno/público, estados/escape, indicador e pacote público revalidado; pacote privado e QA de scanner/JS previamente aprovados permanecem. Sem merge/deploy.
+
 **Direção corrigida pelo responsável (01/12/2026):** Links Úteis terá modalidade interna no shell visual comum do Portal, preservando o catálogo público independente sem menu privado. Reutilizar a renderização e a lógica existentes, incluindo scanner, busca, cópia, URL direta, estados e requisitos; não duplicar o sistema, introduzir CRUD ou alterar backend/dados por conveniência. C2 vigente e composição global do Portal são referências complementares. Delta de composição interna em laboratório com fixtures pendente; QA focal, regressão e ZIPs aprovados permanecem válidos nos SHAs testados. QA de navegador anterior não comprova experiência integrada. Integração real condicionada a D03/D07, sem publicação. [Diretriz D01 no Hub](https://github.com/jotaCorsino/technolife-hub/blob/0e335c6360c51ab6ea2650044c7c6896183a732d/fases/HUB-PORTAL-001-ARQUITETURA.md#d01--composição-modular).
 
 Catálogo automático de downloads, somente leitura, com busca e cópia de URLs. PHP, HTML/CSS e JavaScript nativo; sem login, banco ou cadastro de arquivos.
@@ -11,10 +13,10 @@ _Atualizado em 01/12/2026 · Adequação anterior #5 integrada; CONT-001/NOM-001
 | Indicador | Situação |
 | --- | --- |
 | **Primeira versão** | MVP e DEP-001 homologados em 09/10/2026; operação de listagem, cópia e download confirmada pelo responsável |
-| **Agora** | Piloto Links Úteis: C2 e agregado P0 implementados em candidata da etapa 06; QA focal PHP/HTTP aprovado (16/16 HTTP); regressão e ZIPs aprovados; composição interna no shell comum pendente, produção preservada |
+| **Agora** | Piloto Links Úteis: C2 e agregado P0 implementados em candidata da etapa 06; QA focal PHP/HTTP aprovado (16/16 HTTP); regressão e ZIPs aprovados na base; renderização compartilhada implementada, QA do delta pendente, produção preservada |
 | **Quanto falta** | Nenhuma pendência do MVP registrada. Evolução visual futura por gate próprio |
 | **Adequação metodológica** | Adequação 5D homologada; vigência após integração #7. [Registro](docs/03-ROADMAP.md#adequacao-metodologica--continuidade-e-nomenclatura) |
-| **Próximo passo** | Composição interna do [piloto Links Úteis](docs/PILOTO-LINKS-UTEIS.md), preservando D03 e gates de publicação |
+| **Próximo passo** | QA da composição interna do [piloto Links Úteis](docs/PILOTO-LINKS-UTEIS.md), preservando D03 e gates de publicação |
 
 ## Pendências
 
