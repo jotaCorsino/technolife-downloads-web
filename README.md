@@ -1,5 +1,7 @@
 # Technolife — Central de Links
 
+**Piloto:** mensagem 401 genérica aplicada e testada; limpeza Stardust concluída; limpeza cPanel pendente apenas da classificação residual e pós-check.
+
 **Retenção:** responsável dispensou versões anteriores no servidor para este piloto; limpeza nominal pendente.
 
 **Aceite geral informado; limpeza residual do piloto pendente.** Verificações manuais individuais não comprovadas; rollback preservado.
