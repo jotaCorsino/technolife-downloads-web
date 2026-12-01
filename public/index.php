@@ -77,66 +77,12 @@ function privateDirectoryIsSafe(string $directory): bool
         && preg_match('~(?:^|/)public_html(?:/|$)~', $private) !== 1;
 }
 
-$downloads = [];
-$loadFailed = true;
-$private = privateDirectory();
-
-if ($private !== null && privateDirectoryIsSafe($private)) {
-    [$directory, $baseUrl] = downloadConfiguration($private);
-    $scannerFile = $private . '/DownloadScanner.php';
-
-    if ($directory !== null && $directory !== '' && $baseUrl !== null && $baseUrl !== '' && @is_file($scannerFile)) {
-        try {
-            @require_once $scannerFile;
-            $downloads = DownloadScanner::scan($directory, $baseUrl);
-            $loadFailed = false;
-        } catch (Throwable) {
-            // Never expose configuration, filesystem paths or internal errors in HTML.
-        }
-    }
-}
-
-$total = count($downloads);
-$initialCount = $total === 1 ? '1 arquivo disponível' : $total . ' arquivos disponíveis';
+/** Renderização compartilhada do catálogo, sem cabeçalho ou shell. */
+function renderLinksCatalog(array $downloads, bool $loadFailed): void
+{
+    $total = count($downloads);
+    $initialCount = $total === 1 ? '1 arquivo disponível' : $total . ' arquivos disponíveis';
 ?>
-<!doctype html>
-<html lang="pt-BR">
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="color-scheme" content="light">
-    <meta name="theme-color" content="#071a52">
-    <title>Central de Links | Technolife</title>
-    <link rel="icon" type="image/png" href="assets/favicon-technolife.png">
-    <link rel="stylesheet" href="styles.css">
-    <script src="app.js" defer></script>
-</head>
-<body>
-    <a class="skip-link" href="#main-content">Ir para o conteúdo</a>
-    <header class="topbar">
-        <div class="topbar__content">
-            <div class="brand" aria-label="Technolife Informática — Downloads">
-                <img class="brand__logo" src="assets/logo-technolife.png" alt="Technolife Informática" width="243" height="129">
-                <span class="brand__divider" aria-hidden="true"></span>
-                <span class="brand__product">Downloads</span>
-            </div>
-            <span class="read-only-badge">
-                <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg>
-                Somente leitura
-            </span>
-        </div>
-    </header>
-
-    <main class="page-shell" id="main-content">
-        <header class="page-heading">
-            <div>
-                <p class="eyebrow">CATÁLOGO DE DOWNLOADS</p>
-                <h1>Central de Links</h1>
-                <p class="intro">Encontre o arquivo certo e compartilhe seu link direto.</p>
-            </div>
-            <p class="page-note">A lista é atualizada ao recarregar a página.</p>
-        </header>
-
         <section class="catalog" aria-labelledby="catalog-title">
             <div class="catalog-toolbar">
                 <div>
@@ -197,6 +143,88 @@ $initialCount = $total === 1 ? '1 arquivo disponível' : $total . ' arquivos dis
                 </div>
             <?php endif; ?>
         </section>
+<?php
+}
+
+$downloads = [];
+$loadFailed = true;
+$private = privateDirectory();
+
+if ($private !== null && privateDirectoryIsSafe($private)) {
+    [$directory, $baseUrl] = downloadConfiguration($private);
+    $scannerFile = $private . '/DownloadScanner.php';
+
+    if ($directory !== null && $directory !== '' && $baseUrl !== null && $baseUrl !== '' && @is_file($scannerFile)) {
+        try {
+            @require_once $scannerFile;
+            $downloads = DownloadScanner::scan($directory, $baseUrl);
+            $loadFailed = false;
+        } catch (Throwable) {
+            // Never expose configuration, filesystem paths or internal errors in HTML.
+        }
+    }
+}
+
+$total = count($downloads);
+if (defined('TECHNOLIFE_LINKS_METRIC_REQUEST') && TECHNOLIFE_LINKS_METRIC_REQUEST === true) {
+    // Internal entry point selected exclusively by metric.php, never by request parameters.
+    return;
+}
+// Seleção exclusivamente pelo chamador PHP; nunca por query, cookie ou header.
+// O chamador interno deve validar identidade/origem antes de incluir este arquivo.
+if (defined('TECHNOLIFE_LINKS_CATALOG_REQUEST') && TECHNOLIFE_LINKS_CATALOG_REQUEST === true) {
+    renderLinksCatalog($downloads, $loadFailed);
+    return;
+}
+?>
+<!doctype html>
+<html lang="pt-BR" class="tl-ds" data-theme="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#ffffff">
+    <title>Links Úteis | Technolife</title>
+    <link rel="icon" type="image/png" href="assets/favicon-technolife.png">
+    <link rel="stylesheet" href="assets/c2/tokens.css">
+    <link rel="stylesheet" href="assets/c2/icons.css">
+    <link rel="stylesheet" href="assets/c2/components.css">
+    <link rel="stylesheet" href="assets/c2/theme.css">
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="assets/c2/brand.mjs"></script>
+    <script type="module" src="theme.mjs"></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Ir para o conteúdo</a>
+    <header class="topbar">
+        <div class="topbar__content">
+            <div class="brand" aria-label="Technolife Informática — Downloads">
+                <img class="brand__logo logo" data-tl-brand src="assets/c2/brand/logo-technolife.webp" alt="Technolife" width="243" height="129">
+                <span class="brand__divider" aria-hidden="true"></span>
+                <span class="brand__product">Links Úteis</span>
+            </div>
+            <div class="topbar-actions">
+            <span class="read-only-badge">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg>
+                Somente leitura
+            </span>
+            <button id="catalog-theme" class="btn ghost icon-only" type="button" aria-pressed="false" aria-label="Tema escuro" hidden><span class="icon i-moon" aria-hidden="true"></span></button>
+            </div>
+        </div>
+    </header>
+
+    <main class="page-shell" id="main-content">
+        <header class="page-heading">
+            <div>
+                <p class="eyebrow">CATÁLOGO DE DOWNLOADS</p>
+                <h1>Links Úteis</h1>
+                <p class="intro">Encontre o arquivo certo e compartilhe seu link direto.</p>
+            </div>
+            <p class="page-note">A lista é atualizada ao recarregar a página.</p>
+        </header>
+
+<?php renderLinksCatalog($downloads, $loadFailed); ?>
 
         <footer class="page-footer">Os links abrem diretamente o arquivo hospedado.</footer>
     </main>
