@@ -9,10 +9,10 @@ _Atualizado em 01/12/2026 · Adequação anterior #5 integrada; CONT-001/NOM-001
 | Indicador | Situação |
 | --- | --- |
 | **Primeira versão** | MVP e DEP-001 homologados em 09/10/2026; operação de listagem, cópia e download confirmada pelo responsável |
-| **Agora** | Governança e painel Modelo B integrados; aplicação e implantação existentes preservadas |
+| **Agora** | Piloto Links Úteis: C2 e agregado P0 implementados em candidata da etapa 06; QA/aceite pendentes, produção preservada |
 | **Quanto falta** | Nenhuma pendência do MVP registrada. Evolução visual futura por gate próprio |
 | **Adequação metodológica** | Adequação 5D homologada; vigência após integração #7. [Registro](docs/03-ROADMAP.md#adequacao-metodologica--continuidade-e-nomenclatura) |
-| **Próximo passo** | Manter operação e tratar somente demanda autorizada |
+| **Próximo passo** | QA local integrado do [piloto Links Úteis](docs/PILOTO-LINKS-UTEIS.md), preservando D03 e gates de publicação |
 
 ## Pendências
 

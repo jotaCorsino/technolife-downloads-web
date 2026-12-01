@@ -1,0 +1,7 @@
+# Piloto operacional de Links Úteis — HUB-PORTAL-001/06
+
+Estado: candidata implementada, QA e homologação pendentes. Base a89fa4ab79aeaefc9d98355b78e7a1f07296c25b; scanner, lógica de busca/cópia, favicon e arquivos legados preservados. Runtime C2-RC1: oito blobs pinados em docs/dependencias-c2.json. Acesso público independente, sem login ou shell privado; tema local não sensível. O shell interno depende de D03 e ambiente homologado.
+
+Indicador P0 `links.available`: `GET /links/metric.php`, desabilitado por padrão (403) até autorização e configuração do ambiente. Somente catálogo aprovado; mesma carga do scanner da página, sem nome, URL de arquivo, caminho, distribuição, data de inclusão ou contagem de downloads. Inteiro >= 0, `empty` somente para zero observado; falha de carga é 503/unavailable, não zero. Instante UTC, revisão do blob do scanner, destino fixo /links/. No-store, sem CORS, sem credenciais, sem escrita, sem parâmetros de origem. A habilitação `TECHNOLIFE_LINKS_METRIC_ENABLED=1` é exclusivamente local em QA nesta etapa até prova/aceite do ambiente. Não instalar/persistir configuração real.
+
+QA: sintaxe PHP/JS, suíte do scanner e interface (regressão), contrato métrico com fixtures, paridade contagem/HTML, isolamento HTTP, pacotes, tema/teclado/reflow/zoom e aceite humano. Produção e identidade permanecem intocadas. Rollback: preservar main anterior e pacotes anteriores; nenhum deploy autorizado.

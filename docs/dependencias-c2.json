@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "scope": "candidate; no deployment",
+  "supplier": "jotaCorsino/technolife-setup-sistemas",
+  "sourceCommit": "7c66ce3d288944ef175c94cfcbb13105dad41e83",
+  "revision": "C2-RC1",
+  "files": [
+    {
+      "source": "design/experimental/sis-evo-002/candidato/tokens.css",
+      "path": "public/assets/c2/tokens.css",
+      "gitBlobSha1": "f8f18cffdb135b07573642e955bd1219fb646d96"
+    },
+    {
+      "source": "design/experimental/sis-evo-002/candidato/icons.css",
+      "path": "public/assets/c2/icons.css",
+      "gitBlobSha1": "f296c4aa69d0a1929bd06fa9565e2fa01bc2cc73"
+    },
+    {
+      "source": "design/experimental/sis-evo-002/candidato/components.css",
+      "path": "public/assets/c2/components.css",
+      "gitBlobSha1": "e3562b702c614cfc365943a9aed46e17a7b623fc"
+    },
+    {
+      "source": "design/experimental/sis-evo-002/candidato/theme.css",
+      "path": "public/assets/c2/theme.css",
+      "gitBlobSha1": "43509313d457de02b4e6db9b3ea5c0f9937142a5"
+    },
+    {
+      "source": "design/experimental/sis-evo-002/candidato/brand.mjs",
+      "path": "public/assets/c2/brand.mjs",
+      "gitBlobSha1": "431e36b2053ba16cd8d7e5ff656f14760185502f"
+    },
+    {
+      "source": "design/experimental/sis-evo-002/candidato/brand/logo-technolife.webp",
+      "path": "public/assets/c2/brand/logo-technolife.webp",
+      "gitBlobSha1": "ce64ceb79034cfe552bc03408f10fc88d4a4e2c6"
+    },
+    {
+      "source": "design/experimental/sis-evo-002/candidato/brand/logo-technolife-dark.svg",
+      "path": "public/assets/c2/brand/logo-technolife-dark.svg",
+      "gitBlobSha1": "bdac45a2f7ec425970060b3a5c2387b21244dcce"
+    },
+    {
+      "source": "design/experimental/sis-evo-002/candidato/ICON-LICENSE.txt",
+      "path": "public/assets/c2/ICON-LICENSE.txt",
+      "gitBlobSha1": "b2466742822aa2f7ef723bc9c99cf8d4d642f603"
+    }
+  ]
+}
