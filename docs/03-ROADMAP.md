@@ -1,5 +1,7 @@
 # 03 — Roadmap e acompanhamento
 
+**Direção corrigida pelo responsável (01/12/2026):** Links Úteis terá modalidade interna no shell visual comum do Portal, preservando o catálogo público independente sem menu privado. Reutilizar a renderização e a lógica existentes, incluindo scanner, busca, cópia, URL direta, estados e requisitos; não duplicar o sistema, introduzir CRUD ou alterar backend/dados por conveniência. C2 vigente e composição global do Portal são referências complementares. Delta de composição interna em laboratório com fixtures pendente; QA focal, regressão e ZIPs aprovados permanecem válidos nos SHAs testados. QA de navegador anterior não comprova experiência integrada. Integração real condicionada a D03/D07, sem publicação. [Diretriz D01 no Hub](https://github.com/jotaCorsino/technolife-hub/blob/0e335c6360c51ab6ea2650044c7c6896183a732d/fases/HUB-PORTAL-001-ARQUITETURA.md#d01--composição-modular).
+
 ## Estado homologado em 09/10/2026
 
 **Marco de entrega solicitado às 14h12:** disponibilizar a Central de Links para os técnicos **até 15h de 09/10/2026 (America/Sao_Paulo)**, no endereço **`https://suporte.technolife.net.br/links/`**, criando a subpasta `links/` no domínio. Prazo prioritário, condicionado à segurança do deploy. Ver [DEP-001](../tasks/DEP-001-IMPLANTACAO-CPANEL.md).
