@@ -1,5 +1,7 @@
 # Technolife — Central de Links
 
+**Retenção:** responsável dispensou versões anteriores no servidor para este piloto; limpeza nominal pendente.
+
 **Aceite geral informado; limpeza residual do piloto pendente.** Verificações manuais individuais não comprovadas; rollback preservado.
 
 **Portal e Links instalados — 01/12/2026:** ativação e smoke HTTP inicial PASS; QA autenticado e limpeza residual pendentes. Raiz privada comum `technolife-hub/`; Recorrências preservada. Não confundir instalação com homologação ou merge.
