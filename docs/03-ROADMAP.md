@@ -53,3 +53,8 @@ Qualquer mudança posterior de escopo deve ser registrada antes de implementada.
 ## Adequação HUB-EVO-001/08 — 27/11/2026
 
 MVP e DEP-001 preservados, sem reiniciar gates. AGENTS e Modelo B homologados e integrados (#5), sem alteração de aplicação. SIS-EVO-001 futura e condicionada; catálogo público read-only permanece. Gate documental encerrado; nenhum teste ou deploy novo.
+
+
+## Adequação metodológica — continuidade e nomenclatura
+
+**01/12/2026 — candidata 5D:** [Hub #67](https://github.com/jotaCorsino/technolife-hub/pull/67), base `4591cfe2b8c8f277f367ece9ab9153850699d881`; [ÓRBITA `eb9db1c549e038a2197f2b1598c427ce8672ec27`](https://github.com/jotaCorsino/orbita-development-model/tree/eb9db1c549e038a2197f2b1598c427ce8672ec27) · [contrato de trabalho](https://github.com/jotaCorsino/orbita-development-model/blob/eb9db1c549e038a2197f2b1598c427ce8672ec27/onboarding/CONTRATO-DE-TRABALHO.md) · [política Hub `45b7deb584b4e4b9d4607fc4f4c3dd37d601a646`](https://github.com/jotaCorsino/technolife-hub/blob/45b7deb584b4e4b9d4607fc4f4c3dd37d601a646/governanca/POLITICA.md) · [Setup Sistemas `badf4d77f1f1124936c233967acb269fa9d1c3a3`](https://github.com/jotaCorsino/technolife-setup-sistemas/blob/badf4d77f1f1124936c233967acb269fa9d1c3a3/AGENTS.md). CONT-001 agrupa etapa e subetapas no mesmo chat (5A–5E no Hub); NOM-001 preserva contratos técnicos. Modelo B, MVP e DEP-001 homologados preservados; catálogo read-only sem login/banco. C1 vigente para adoção individual autorizada; não executar LINKS-EVO-001 nem alterar kit ou produto por esta adequação. Homologação e integração documental pendentes. README: ATUALIZADO na candidata.
