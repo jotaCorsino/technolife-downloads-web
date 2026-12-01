@@ -9,10 +9,10 @@ _Atualizado em 01/12/2026 · Adequação anterior #5 integrada; CONT-001/NOM-001
 | Indicador | Situação |
 | --- | --- |
 | **Primeira versão** | MVP e DEP-001 homologados em 09/10/2026; operação de listagem, cópia e download confirmada pelo responsável |
-| **Agora** | Piloto Links Úteis: C2 e agregado P0 implementados em candidata da etapa 06; QA focal PHP/HTTP aprovado (16/16 HTTP); regressão integrada e aceite pendentes, produção preservada |
+| **Agora** | Piloto Links Úteis: C2 e agregado P0 implementados em candidata da etapa 06; QA focal PHP/HTTP aprovado (16/16 HTTP); regressão e ZIPs aprovados; navegador/aceite pendentes, produção preservada |
 | **Quanto falta** | Nenhuma pendência do MVP registrada. Evolução visual futura por gate próprio |
 | **Adequação metodológica** | Adequação 5D homologada; vigência após integração #7. [Registro](docs/03-ROADMAP.md#adequacao-metodologica--continuidade-e-nomenclatura) |
-| **Próximo passo** | QA residual integrado do [piloto Links Úteis](docs/PILOTO-LINKS-UTEIS.md), preservando D03 e gates de publicação |
+| **Próximo passo** | QA de navegador do [piloto Links Úteis](docs/PILOTO-LINKS-UTEIS.md), preservando D03 e gates de publicação |
 
 ## Pendências
 
@@ -40,3 +40,6 @@ Catálogo público apenas de arquivos autorizados: ignorar dotfiles, subpastas e
 
 
 **QA focal local em 01/12/2026:** PHP 8.4.24, três blobs Git conferidos (index.php `7ad9f77b5cfc4b42c11b62bd283ae334395544e4`, metric.php `9db0fd88e8892fd9e2a802b074b35da5cb1301f4`, scanner `afaec68c6c3381815509a4ab2183873f8cf9dd70`), sintaxe 3/3 PASS; HTTP loopback 16/16 PASS, fixtures exclusivamente fictícias. Contagem e HTML com quatro arquivos elegíveis; filtros de dotfiles, subpastas e symlinks, escape e URL codificada, zero observado, 403/405/503, atualização por inclusão/retirada, query ignorada, no-store/nosniff/sem CORS, contrato mínimo e 404 de arquivos privados verificados. Nenhum cPanel ou arquivo real inspecionado; regressão de interface, pacote, navegador e aceite pendentes.
+
+
+**QA residual no Stardust (01/12/2026):** evidência terminal do responsável no Portal `34de39d8865b36a63ea77a3a438d821952f71889`, fornecedor `9b0a624e72304c2623386b02d961619297bf2ade`: 7/7 controles de integridade (incluindo oito blobs C2), scanner 9 grupos PASS, interface PHP PASS, Node busca/cópia 2/2 PASS, ZIPs público/privado 2/2 PASS. SHA256 público `991777972f1e8c282175577c5ae82335e8395ef3c784d19f82d07df31211eddf`, privado `45d95660431ea18d9b09999b118f319eb9ff479fb298988b599cb0017b14c8ea`; geração temporária, sem publicação. Interrupção antes de iniciar navegador: `ModuleNotFoundError: No module named 'playwright'` no Python global. Reutilizar Playwright 1.65.2 em venv temporário e Chrome local, executar somente navegador/zoom/aceite; nenhum defeito funcional demonstrado por essa interrupção. D03/D07 preservados.
