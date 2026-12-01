@@ -1,8 +1,10 @@
 # Technolife — Central de Links
 
-**Piloto:** mensagem 401 genérica aplicada e testada; limpeza Stardust concluída; limpeza cPanel pendente apenas da classificação residual e pós-check.
+**Piloto operacional — etapa 06 encerrada:** instalação, mensagem 401 genérica e limpeza nominal cPanel/Stardust comprovadas; versão anterior removida por decisão do responsável. Aceite geral declarado; verificações autenticadas individuais seguem como ressalva para QA integrado. Próximo bloco: integração progressiva, etapa 07. PRs funcionais ainda abertas.
 
-**Retenção:** responsável dispensou versões anteriores no servidor para este piloto; limpeza nominal pendente.
+**Piloto:** mensagem 401 genérica aplicada e testada; limpeza cPanel e Stardust concluída.
+
+**Retenção:** versões anteriores removidas conforme decisão do responsável; limpeza nominal PASS.
 
 **Aceite geral informado; limpeza residual do piloto pendente.** Verificações manuais individuais não comprovadas; rollback preservado.
 
