@@ -2,7 +2,7 @@
 
 Catálogo automático de downloads, somente leitura, com busca e cópia de URLs. PHP, HTML/CSS e JavaScript nativo; sem login, banco ou cadastro de arquivos.
 
-_Atualizado em 01/12/2026 · Adequação anterior #5 integrada; candidata 5D CONT-001/NOM-001 em homologação documental._
+_Atualizado em 01/12/2026 · Adequação anterior #5 integrada; CONT-001/NOM-001 homologados em 01/12/2026, vigentes após integração #7._
 
 ## Situação atual
 
@@ -11,7 +11,7 @@ _Atualizado em 01/12/2026 · Adequação anterior #5 integrada; candidata 5D CON
 | **Primeira versão** | MVP e DEP-001 homologados em 09/10/2026; operação de listagem, cópia e download confirmada pelo responsável |
 | **Agora** | Governança e painel Modelo B integrados; aplicação e implantação existentes preservadas |
 | **Quanto falta** | Nenhuma pendência do MVP registrada. Evolução visual futura por gate próprio |
-| **Adequação metodológica** | Candidata 5D; homologação e integração próprias pendentes. [Registro](docs/03-ROADMAP.md#adequacao-metodologica--continuidade-e-nomenclatura) |
+| **Adequação metodológica** | Adequação 5D homologada; vigência após integração #7. [Registro](docs/03-ROADMAP.md#adequacao-metodologica--continuidade-e-nomenclatura) |
 | **Próximo passo** | Manter operação e tratar somente demanda autorizada |
 
 ## Pendências
