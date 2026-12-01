@@ -65,3 +65,6 @@ MVP e DEP-001 preservados, sem reiniciar gates. AGENTS e Modelo B homologados e 
 ## Piloto operacional de Links Úteis — HUB-PORTAL-001/06
 
 Candidata C2 e agregado `links.available` implementados; QA local e aceite pendentes. Main/produção preservadas. [Contrato e limites](PILOTO-LINKS-UTEIS.md).
+
+
+**QA focal local em 01/12/2026:** PHP 8.4.24, três blobs Git conferidos (index.php `7ad9f77b5cfc4b42c11b62bd283ae334395544e4`, metric.php `9db0fd88e8892fd9e2a802b074b35da5cb1301f4`, scanner `afaec68c6c3381815509a4ab2183873f8cf9dd70`), sintaxe 3/3 PASS; HTTP loopback 16/16 PASS, fixtures exclusivamente fictícias. Contagem e HTML com quatro arquivos elegíveis; filtros de dotfiles, subpastas e symlinks, escape e URL codificada, zero observado, 403/405/503, atualização por inclusão/retirada, query ignorada, no-store/nosniff/sem CORS, contrato mínimo e 404 de arquivos privados verificados. Nenhum cPanel ou arquivo real inspecionado; regressão de interface, pacote, navegador e aceite pendentes.
