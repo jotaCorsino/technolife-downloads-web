@@ -190,7 +190,7 @@ if (defined('TECHNOLIFE_LINKS_CATALOG_REQUEST') && TECHNOLIFE_LINKS_CATALOG_REQU
     <link rel="stylesheet" href="assets/c2/icons.css">
     <link rel="stylesheet" href="assets/c2/components.css">
     <link rel="stylesheet" href="assets/c2/theme.css">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.182c47f1bfba.css">
     <script type="module" src="assets/c2/brand.mjs"></script>
     <script type="module" src="theme.mjs"></script>
     <script src="app.js" defer></script>
