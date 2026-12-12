@@ -88,7 +88,7 @@ try {
     check(str_contains($html, 'data-copy-url="https://example.invalid/downloads/Ol%C3%A1%20Mundo%20%231%3F.tar.gz"'), 'URL de cópia incorreta');
     check(str_contains($html, 'aria-label="Abrir ou baixar Technolife-RustDesk-Windows.zip"'), 'Ação de download sem nome acessível');
     check(str_contains($html, 'aria-label="Copiar link de Technolife-RustDesk-Windows.zip"'), 'Ação de cópia sem nome acessível');
-    check(str_contains($html, 'assets/logo-technolife.png'), 'Marca Technolife ausente');
+    check(str_contains($html, 'assets/c2/brand/logo-technolife.webp'), 'Marca Technolife ausente');
     check(!str_contains($html, '>Abrir / baixar</a>') && !str_contains($html, '>Copiar link</button>'), 'Ações devem exibir apenas ícones');
     check(str_contains($html, 'ACME &lt;img src=x onerror=alert(1)&gt;'), 'Nome HTML não foi escapado');
     check(!str_contains($html, '<img src=x onerror=alert(1)>'), 'HTML não confiável foi injetado');

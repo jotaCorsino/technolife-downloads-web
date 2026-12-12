@@ -1,0 +1,23 @@
+/* C2-RC1: adaptação candidata das classes C1; sem mudar dimensões ou JS do produto. */
+:root.tl-ds :where(a:not(.btn)){color:var(--link)}
+:root.tl-ds .logo{background:transparent;padding:0;border:0;border-radius:0;box-shadow:none;object-fit:contain}
+:root.tl-ds .btn.primary:hover:not(:disabled){background:var(--primary);color:var(--on-primary);text-decoration:underline}
+:root.tl-ds .btn:not(.primary):not(.danger):not(.ghost){background:var(--secondary-action);color:#000000;border-color:transparent;box-shadow:none}
+:root.tl-ds .btn:not(.primary):not(.danger):not(.ghost):hover:not(:disabled){background:var(--secondary-action);color:#000000;text-decoration:underline}
+:root.tl-ds .btn.ghost:hover:not(:disabled){background:var(--selected);color:var(--selected-ink)}
+:root.tl-ds :where(.field input:not([type=checkbox]):not([type=radio]),.field select,.field textarea,.top select){background:var(--control-fill);color:var(--ink);border-color:var(--control)}
+:root.tl-ds .field input::placeholder{color:var(--muted);opacity:1}
+:root.tl-ds .nav button[aria-current=page]{background:var(--selected);color:var(--selected-ink);border-color:transparent;box-shadow:none}
+:root.tl-ds .panel:not(.tl-document){background:var(--panel-fill);box-shadow:none}
+:root.tl-ds .field [aria-invalid="true"]{border-color:var(--error)}
+:root.tl-ds .btn:disabled{opacity:1;background:var(--disabled-bg);color:var(--disabled);border-color:transparent}
+@media(forced-colors:none){
+ :root.tl-ds[data-theme="dark"] :where(.sidebar,.top,.panel:not(.tl-document),.sidebar-foot){border-color:transparent;box-shadow:none}
+ :root.tl-ds[data-theme="dark"] :where(.field input:not([type=checkbox]):not([type=radio]),.field select,.field textarea,.top select):not([aria-invalid="true"]){border-color:transparent;color:#FFFFFF}
+ :root.tl-ds[data-theme="dark"] .field input::placeholder{color:#FFFFFF}
+}
+:root.tl-ds :focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+@media(forced-colors:active){
+ :root.tl-ds :where(button,input,select,textarea){border:1px solid ButtonText}
+ :root.tl-ds :focus-visible{outline:3px solid Highlight}
+}
